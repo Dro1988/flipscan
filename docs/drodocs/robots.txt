@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /flipscan/drodocs/
+
+Sitemap: https://dro1988.github.io/flipscan/drodocs/sitemap.xml
