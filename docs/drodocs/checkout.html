@@ -21,42 +21,20 @@
 </div></header>
 <section><div class="wrap">
   <h2 class="sec">Checkout</h2>
-  <p class="secsub" id="picked">Your pick: <strong>the DroDocs catalog</strong>.</p>
+  <p class="secsub">All DroDocs products are sold and delivered through Whop — secure checkout, instant download after payment. Pick your product below.</p>
 
-  <div class="honest" style="margin-bottom:28px">
-    <h3>Launch-week checkout — the straight story</h3>
-    <p>DroDocs is in its launch activation window: the storefront and every product are finished, and card checkout switches on the moment our payment account completes its one-time verification (a step only the account owner can do — it's in motion). <strong>Nothing is charged today and there is no fake buy button.</strong> Leave your email below and you get the purchase link the moment checkout opens — launch buyers are first in line, at the prices on this page, which are locked for the launch list.</p>
-  </div>
-
-  <h3 style="color:var(--navy)">Get the purchase link first</h3>
-  <form class="launch" action="https://formsubmit.co/dandrsalesllc@gmail.com" method="POST">
-    <input type="hidden" name="_subject" value="DroDocs launch list — send my purchase link">
-    <input type="hidden" name="_captcha" value="true">
-    <input type="hidden" name="product" id="productField" value="catalog">
-    <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address">
-    <button class="btn" type="submit">Email me the purchase link</button>
-  </form>
-  <p class="small" style="margin-top:12px">One email when checkout opens. No spam, no list-selling, unsubscribe with one reply. Prefer to just ask a question? Write to dandrsalesllc@gmail.com.</p>
-
-  <h3 style="color:var(--navy);margin-top:36px">Prices (locked for the launch list)</h3>
   <table class="spec">
-    <tr><th>Owner-Operator Money Kit</th><td>$24 — workbook + printable logs + guide (ZIP)</td></tr>
-    <tr><th>Maintenance &amp; Repair Record Book</th><td>$14 — 12-page fillable/printable PDF</td></tr>
-    <tr><th>Detention &amp; Freight Evidence Kit</th><td>$29 — 7-page print-ready PDF</td></tr>
-    <tr><th>Complete Cab Office Bundle</th><td>$49 — all three kits (separately $67)</td></tr>
+    <tr><th>Owner-Operator Money Kit</th><td>$24 — workbook + printable logs + guide (ZIP) &nbsp;<a class="btn" href="https://whop.com/drodocs/owner-operator-money-kit/">Buy — $24</a></td></tr>
+    <tr><th>Maintenance &amp; Repair Record Book</th><td>$14 — 12-page fillable/printable PDF &nbsp;<a class="btn" href="https://whop.com/drodocs/maintenance-repair-record-book/">Buy — $14</a></td></tr>
+    <tr><th>Detention &amp; Freight Evidence Kit</th><td>$29 — 7-page print-ready PDF &nbsp;<a class="btn" href="https://whop.com/drodocs/detention-freight-evidence-kit/">Buy — $29</a></td></tr>
+    <tr><th>Complete Cab Office Bundle</th><td>$49 — all three kits (separately $67) &nbsp;<a class="btn" href="https://whop.com/drodocs/complete-cab-office-bundle/">Buy — $49</a></td></tr>
+    <tr><th>Scholarship Application Tracker</th><td>$9.95 — tracker workbook + quick-start guide (ZIP) &nbsp;<a class="btn" href="https://whop.com/drodocs/products/scholarship-application-tracker-c2/">Buy — $9.95</a></td></tr>
+    <tr><th>Irregular Income Budget Planner</th><td>$12 — 7-page printable planner + budget calculator (ZIP) &nbsp;<a class="btn" href="https://whop.com/drodocs/products/irregular-income-budget-planner-22/">Buy — $12</a></td></tr>
   </table>
+  <p class="small" style="margin-top:12px">Questions? Write to dandrsalesllc@gmail.com.</p>
 </div></section>
 <footer class="site"><div class="wrap">
   <p><strong style="color:#fff">DroDocs</strong> — a DroApps store · dandrsalesllc@gmail.com</p>
   <p class="small">Personal/business record-keeping only — not an ELD and not a DOT compliance substitute.</p>
 </div></footer>
-<script>
-(function(){
-  var names={"money-kit":"Owner-Operator Money Kit — $24","maintenance-book":"Maintenance & Repair Record Book — $14",
-             "detention-kit":"Detention & Freight Evidence Kit — $29","bundle":"The Complete Cab Office Bundle — $49"};
-  var p=new URLSearchParams(location.search).get("product");
-  if(p&&names[p]){document.getElementById("picked").innerHTML="Your pick: <strong>"+names[p]+"</strong>.";
-    document.getElementById("productField").value=p;}
-})();
-</script>
 </body></html>
