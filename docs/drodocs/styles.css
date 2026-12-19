@@ -58,3 +58,5 @@ footer.site{background:var(--navy2);color:#aebbd6;padding:36px 0;margin-top:0}
 footer.site a{color:#dfe7f5}
 .small{font-size:13.5px;color:var(--mut)}
 @media(max-width:640px){.hero h1{font-size:31px} nav.main{gap:12px}}
+
+.promo{background:#c8102e;color:#fff;text-align:center;font-weight:800;font-size:16.5px;letter-spacing:.2px;padding:11px 16px}
